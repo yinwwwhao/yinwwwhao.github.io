@@ -12,6 +12,7 @@
   -webkit-line-clamp: 2;
   overflow: hidden;
   margin-top: 0.5rem;
+  padding: 0 32px;
   color: var(--anzhiyu-secondtext);
   font-size: 14px;
   line-height: 1.5;
