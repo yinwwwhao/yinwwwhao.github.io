@@ -1,0 +1,25 @@
+/* 首页文章卡片高度随摘要自适应 */
+#content-inner #recent-posts > .recent-post-item {
+  height: auto;
+}
+
+/* 首页文章卡片显示摘要 */
+#content-inner #recent-posts > .recent-post-item > .recent-post-info > .content {
+  opacity: 1;
+  height: auto;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  margin-top: 0.5rem;
+  color: var(--anzhiyu-secondtext);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* 给底部日期/标签留出空间，避免和摘要重叠 */
+#recent-posts > .recent-post-item > .recent-post-info {
+  height: auto;
+  min-height: 174px;
+  padding-bottom: 64px;
+}
