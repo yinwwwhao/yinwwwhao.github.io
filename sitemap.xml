@@ -191,13 +191,6 @@
 
   
   <url>
-    <loc>https://cayc432.netlify.app/tags/%E5%BC%80%E7%AF%87/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://cayc432.netlify.app/tags/%E6%A2%A6%E5%A2%83/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -241,6 +234,13 @@
   
   <url>
     <loc>https://cayc432.netlify.app/tags/%E6%91%98%E6%8A%84/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://cayc432.netlify.app/tags/%E5%BC%80%E7%AF%87/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -333,14 +333,14 @@
   </url>
   
   <url>
-    <loc>https://cayc432.netlify.app/categories/Poems/</loc>
+    <loc>https://cayc432.netlify.app/categories/Literature/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://cayc432.netlify.app/categories/Literature/</loc>
+    <loc>https://cayc432.netlify.app/categories/Poems/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
